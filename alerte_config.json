@@ -1,0 +1,12 @@
+{
+  "regles": [
+    {
+      "sens": "RP",
+      "jour": 5,
+      "debut": "17:00",
+      "fin": "21:00"
+    }
+  ],
+  "modifie_par": "moi",
+  "modifie_le": "2026-10-05 06:07"
+}
